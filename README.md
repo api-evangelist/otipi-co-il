@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Otipi is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://otipi.co.il/
+Otipi (אוטיפי) provides a unified API for sending SMS, email, and verification codes from your application. It offers localized Israeli messaging with prices in shekels, messages sent under your business name, and ready‑to‑use Hebrew text templates. The service targets developers needing reliable two‑factor authentication and notification delivery via a single endpoint.
+
+**Areas:** Company · SMS · Email · Verification · API
+
+## Otipi on APIs.io
+
+Everything profiled for Otipi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/otipi-co-il/](https://apis.io/providers/otipi-co-il/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Otipi Domains API](https://apis.io/apis/otipi-co-il/otipi-co-il-domains-api/) — Your own domain for email: the DNS records it needs, their status in public DNS, and connecting it through Cloudflare.
+- [Otipi Login codes API](https://apis.io/apis/otipi-co-il/otipi-co-il-login-codes-api/) — Send a code, then check what the person typed.
+- [Otipi Messages API](https://apis.io/apis/otipi-co-il/otipi-co-il-messages-api/) — Send one message and follow what happens to it.
+- [Otipi Supabase Auth API](https://apis.io/apis/otipi-co-il/otipi-co-il-supabase-auth-api/) — Addresses that Supabase Auth calls: phone codes by SMS, and all of its emails.
+- [Otipi Test mode API](https://apis.io/apis/otipi-co-il/otipi-co-il-test-mode-api/) — The owner's own phone and email, which messages in test mode really reach.
+- [Otipi Twilio Compatible API](https://apis.io/apis/otipi-co-il/otipi-co-il-twilio-compatible-api/) — The SMS API in the shape of Twilio's Messages resource: change the host and put an Otipi key where the Auth Token was. Basic auth, form fields, Twilio…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Otipi Co Il Webhooks](https://apis.io/asyncapis/otipi-co-il/otipi-co-il-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Otipi Agentic Access](https://apis.io/agentic-access/otipi-co-il/otipi-co-il-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Message](https://apis.io/schemas/otipi-co-il/otipi-co-il-message/)
+- [MessageInput](https://apis.io/schemas/otipi-co-il/otipi-co-il-message-input/)
+- [OtpSend](https://apis.io/schemas/otipi-co-il/otipi-co-il-otp-send/)
+- [SupabaseEmailHook](https://apis.io/schemas/otipi-co-il/otipi-co-il-supabase-email-hook/)
+- [TwilioMessage](https://apis.io/schemas/otipi-co-il/otipi-co-il-twilio-message/)
+- [TwilioMessageCreate](https://apis.io/schemas/otipi-co-il/otipi-co-il-twilio-message-create/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Otipi Co Il Context](https://apis.io/jsonld/otipi-co-il/otipi-co-il-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Otipi API Rules](https://apis.io/rules/otipi-co-il/otipi-co-il-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Otipi Authentication](https://apis.io/security/otipi-co-il/otipi-co-il-authentication/)
+- [Otipi Domain Security](https://apis.io/security/otipi-co-il/otipi-co-il-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://otpi.co.il/)
+- [API reference](https://otpi.co.il/docs)
+- [Terms of service](https://otpi.co.il/terms)
+- [Privacy policy](https://otpi.co.il/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.2** — developing · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 69.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.1 |
+| Developer ergonomics | 24.9 |
+| Access clarity | 27.7 |
+
+**Agent readiness 68.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 17.0** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/otipi-co-il/](https://apis.io/providers/otipi-co-il/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Otipi: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/otipi-co-il/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
